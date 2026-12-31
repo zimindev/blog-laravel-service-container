@@ -1,0 +1,7 @@
+public/index.php
+  → the application is created (bootstrap/app.php)
+  → service providers: register(), then boot()
+  → middleware
+  → the router finds a route
+  → the controller, its dependencies come from the container
+  → the response goes back through the middleware
